@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">ClaudeTerm</string>
+    <string name="hint_command">اكتب أمرًا أو سؤالًا...</string>
+    <string name="btn_run_local">تنفيذ محلي</string>
+    <string name="btn_ask_claude">اسأل Claude</string>
+    <string name="btn_clear">مسح</string>
+    <string name="menu_settings">الإعدادات</string>
+    <string name="dialog_api_key_title">مفتاح Claude API</string>
+    <string name="dialog_api_key_hint">الصق مفتاح API هنا (sk-ant-...)</string>
+    <string name="save">حفظ</string>
+    <string name="cancel">إلغاء</string>
+    <string name="welcome_message">مرحبًا بك في ClaudeTerm.\nاكتب أمر shell ونفّذه محليًا، أو اسأل Claude مباشرة.\nملاحظة: التنفيذ المحلي يعمل فقط ضمن صلاحيات هذا التطبيق (sandbox) ولا يمنحك وصولاً جذريًا (root) أو تحكمًا بأجهزة أخرى.\n\n</string>
+</resources>

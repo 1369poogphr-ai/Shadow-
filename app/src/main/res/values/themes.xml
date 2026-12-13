@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.ClaudeTerm" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#1B1B1B</item>
+        <item name="colorPrimaryVariant">#000000</item>
+        <item name="colorOnPrimary">#00FF66</item>
+        <item name="android:windowBackground">#0D0D0D</item>
+    </style>
+</resources>
